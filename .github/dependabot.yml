@@ -4,3 +4,5 @@ updates:
     directory: /                      # パッケージマニフェストの配置先ディレクトリ
     schedule:                         # バージョンアップスケジュール
       interval: daily
+    exclude-paths:
+      - ".github/workflows/0203-yaml-error.yml"
