@@ -5,5 +5,13 @@ updates:
     schedule:                         # バージョンアップスケジュール
       interval: daily
     exclude-paths:
-      - ".github/workflows/0203-yaml-error.yml" # Dependabot の更新が YAML の解析エラーで失敗するため除外
-      - ".github/workflows/0801-old.yml" # 古いバージョンを意図的に指定しているため除外
+      - ".github/workflows/0203-yaml-error.yml"  # Dependabot の更新が YAML の解析エラーで失敗するため除外
+      - ".github/workflows/0801-old.yml"         # 古いバージョンを意図的に指定しているため除外
+    ignore:                                      # バージョンアップの除外設定
+      - dependency-name: actions/upload-artifact # 除外する依存関係の名前
+        versions:                                # 除外対象のバージョン
+          - 4.3.0
+          - 4.3.1
+      - dependency-name: 'actions/*'             # アスタリスクは任意文字列にマッチ
+        update-types:                            # 除外するバージョンアップの種類
+          - version-update:semver-major
