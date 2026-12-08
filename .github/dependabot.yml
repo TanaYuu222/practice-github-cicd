@@ -3,7 +3,7 @@ updates:
   - package-ecosystem: github-actions # パッケージエコシステム
     directory: /                      # パッケージマニフェストの配置先ディレクトリ
     schedule:                         # バージョンアップスケジュール
-      interval: daily
+      interval: weekly
     exclude-paths:
       - ".github/workflows/0203-yaml-error.yml"  # Dependabot の更新が YAML の解析エラーで失敗するため除外
       - ".github/workflows/0801-old.yml"         # 古いバージョンを意図的に指定しているため除外
