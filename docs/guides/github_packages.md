@@ -52,3 +52,4 @@ docker build \
 - イメージ名に大文字は使用できないため、",,"で小文字化
 - label：イメージのトレーサビリティを確保するため
 - annotation：リポジトリとの紐づけ（index）/ パーミッションの継承（manifest）
+- 初回push時のVisibilityはデフォルトで Private になるため、Publicに変更する場合はブラウザ画面から手動変更する必要あり
